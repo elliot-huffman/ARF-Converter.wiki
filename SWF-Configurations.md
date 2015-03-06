@@ -1,0 +1,1 @@
+Below is a list of configurations that are SWF compatible: (coming soon)
