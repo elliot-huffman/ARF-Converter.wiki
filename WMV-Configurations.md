@@ -11,8 +11,8 @@ Below is a list of configurations that are WMV compatible (these should only be 
 `audiocodec=`**x**  
 `videoformat=default`  
 `audioformat=default`  
-`videokeyframes=`**y**  4 - 10`  
-`maxstream=`**z**  500 - 1000`  
+`videokeyframes=`**y**  
+`maxstream=`**z**  
 
 - I do not know what the `PCAudio` setting does so no information will be provided other than it appears to be disabled.  
 - Where **u** is either 0 or 1, 0 for disabled and 1 for enabled. This toggles the inclusion of the chat box in the final video.
