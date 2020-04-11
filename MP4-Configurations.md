@@ -2,7 +2,7 @@ Below is a list of configurations that are MP4 compatible (these should only be 
 
 `[UI]`  
 `chat=`**w**  
-`video=`**x**
+`video=`**x**    
 `qa=`**y**  
 `largeroutline=1`  
 `[MP4]`  
