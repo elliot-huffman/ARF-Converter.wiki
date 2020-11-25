@@ -3,3 +3,4 @@ Documentation is included inside of the script file. You can open it by right cl
 If you're interested in making your own ARF bulk converter the configuration files are explained in the configurations part of this wiki.
 
 [Configurations](https://github.com/elliot-labs/ARF-Converter/wiki/Configurations)
+[MP4 Conversion Components](https://github.com/elliot-labs/ARF-Converter/wiki/MP4-Conversion-Components)
